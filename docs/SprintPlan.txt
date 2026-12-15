@@ -1,1 +1,16 @@
-Sprint Plan Placeholder
+Delivery checklist
+
+Core flow
+- Validate the title, deadline and importance on the server.
+- Save and list tasks through Express and MongoDB.
+
+Prioritization
+- Calculate scores against today's UTC date on read.
+- Test overdue dates, month boundaries and ties.
+
+Demonstration
+- Offer in-memory storage for local evaluation.
+- Check the UI at desktop and mobile widths.
+
+Future scope
+- Add completion, editing and per-user accounts.

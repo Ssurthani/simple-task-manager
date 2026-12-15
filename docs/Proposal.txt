@@ -1,1 +1,10 @@
-Proposal Placeholder
+Simple Task Manager
+
+An analyst has a short list of tasks with competing deadlines. The queue ranks them by declared importance and the number of days left, and explains why a task appears near the top. A small local demo allows evaluation without a database account.
+
+Acceptance criteria
+
+1. A title and one of the three importance levels are required.
+2. Dates are optional and compared on UTC calendar boundaries.
+3. Refreshing the list recomputes scores without requiring an edit.
+4. A missing API connection produces a visible retry message.

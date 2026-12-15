@@ -1,1 +1,9 @@
-UML Placeholder
+Task entity
+
+_id          Unique record identifier
+title        Required trimmed text, maximum 160 characters
+importance   low, medium or high
+deadline     Optional calendar date
+priority     Integer derived at read time
+
+React sends a POST request to the task router. The router validates the input and assigns a score before saving. GET loads records, recalculates their scores and sorts them. See the Mermaid diagram in the repository README.

@@ -1,1 +1,7 @@
-Mockups Placeholder
+The implemented screen is captured in preview.png.
+
+Desktop
+The task title, importance, date and Add task button share one form row. The list shows the title, importance, deadline and score. The expandable explanation defines the score.
+
+Mobile
+The form stacks vertically. Each list item uses two rows to keep titles readable. Refresh remains available above the list.
